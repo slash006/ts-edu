@@ -1,11 +1,7 @@
 import ReactDOM from 'react-dom/client'
 import './app.css'
+import App from "./App";
 
-const label = "React and Vite"
-
-function App() {
-    return <h1 className="font-mono text-4xl">{label}</h1>
-}
 
 const app = document.getElementById('app')
 const root = ReactDOM.createRoot(app)
