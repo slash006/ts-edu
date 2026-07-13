@@ -9,6 +9,7 @@ function App() {
         <PageWrapper>
             <Container>
                 <Header />
+                <main>ssd</main>
             </Container>
         </PageWrapper>
     </>
